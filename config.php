@@ -1,0 +1,17 @@
+<?php
+    define("DB_HOST","localhost");
+    define("DB_USER","root");
+    define("DB_PASS","");
+    define("DB_NAME","maihongphuc_2123110025");
+    define("BASE_URL","http://maihongphuc_nike.test/");
+    define("ADIMIN_EMAIL","admin@gmail.com");
+    define("SITE_NAME","Nike");
+    define("PATH_TO_IMAGES",BASE_URL."site/assets/image/");
+    define("PATH_TO_ADMIN_ASSETS",BASE_URL."admin/assets/");
+    define("INCLUDES_DIR",BASE_URL."site/includes/");
+    define("ADMIN_INCLUDES_DIR",BASE_URL."admin/includes/");
+    define("LIB_DIR",BASE_URL."lib/");
+    define("LAYOUTS_DIR",BASE_URL."site/layouts/");
+    define("ADMIN_LAYOUTS_DIR",BASE_URL."admin/layouts/");
+    define("LIMIT","10");
+?>
